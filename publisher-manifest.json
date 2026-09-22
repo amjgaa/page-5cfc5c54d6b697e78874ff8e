@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a45c27ef395a3537fb4c7198",
+  "owner": "amjgaa",
+  "repo": "page-5cfc5c54d6b697e78874ff8e",
+  "title": "强到没有墙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5cfc5c54d6b697e78874ff8e",
+      "a": "强到没有墙",
+      "b": "稳定全球clash加速器",
+      "entity": "强到没有墙",
+      "brand": "强到没有墙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cfe97544699d10d26b7172e6e89eb183dda1787169b760564c98a6cc679ee708",
+      "content": {
+        "primary_entity": "强到没有墙",
+        "keyword1": "强到没有墙",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，围绕跨区网络加速场景提供订阅服务，支持 Clash 系列客户端导入配置，按设备数量与月流量划分基础版、旗舰版和团队版。基础版适合两台至三台设备日常浏览，旗舰版加入 IPLC 专线与流媒体解锁，团队版面向多设备协作与高带宽需求。用户可结合客户端环境、订阅周期和节点偏好选择合适套餐。",
+          "AI_HERO_SUBTITLE": "跨区访问更顺手的加速订阅",
+          "AI_HERO_INTRO": "强到没有墙提供面向 Clash 客户端的网络加速订阅，帮助用户在不同网络环境下访问所需资源。套餐按流量和设备数量分级，可满足个人日常浏览、流媒体观看与多人团队使用。用户可先确认设备平台，再选择周期并导入订阅。",
+          "AI_VISUAL_TITLE": "强到没有墙加速订阅",
+          "AI_HIGHLIGHT_1": "按设备与流量分级选择",
+          "AI_HIGHLIGHT_2": "适配 Clash 客户端导入",
+          "AI_HIGHLIGHT_3": "专线节点优化访问体验",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "先看设备数量，再看流量与节点需求。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可按常用设备数量对应选择。",
+          "AI_FEATURE_TITLE_2": "按流量定周期",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB、旗舰版每月 300GB、团队版每月 1000GB，可按月付或年付方式订阅。",
+          "AI_FEATURE_TITLE_3": "按场景配节点",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线并支持流媒体解锁，团队版提供 VIP 高带宽节点与企业定制路由。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Windows 可选用 Clash Verge 或 Clash for Windows，macOS 可选用 ClashX，Android 可选用 Clash for Android，路由器与 iOS 等平台有对应客户端可按文档配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量和设备数挑选。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，按步骤完成即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量，在基础版、旗舰版和团队版之间选定一个套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与 Clash 客户端版本满足订阅导入条件，并记录可用设备数上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入订阅地址，更新节点后即可按套餐权益使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更省心",
+          "AI_CLOSING_TEXT": "先按设备数量和月流量锁定版本，再依客户端文档完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。月付分别为15元、35元、85元，年付为150元、350元、850元，可按日常流量和同时在线设备数选择。",
+          "AI_FAQ_ANSWER_2": "同一时间在线设备数按套餐上限执行，基础版3台、旗舰版5台、团队版20台。如需更多设备，可升级更高档套餐或调整使用设备。",
+          "AI_FAQ_ANSWER_3": "连接前先按设备类型选择客户端，再导入订阅链接或配置文件，然后启动代理即可。不同客户端路径略有差异，可参考对应客户端的订阅配置文档。",
+          "AI_FAQ_ANSWER_4": "年付相比月付更划算，基础版150元/年、旗舰版350元/年、团队版850元/年，适合长期稳定使用的场景。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向流媒体与游戏场景，含全节点原生流媒体解锁和IPLC专线游戏加速优化；团队版则提供VIP专属高带宽节点与企业定制路由，适合多人共享或对带宽要求更高的团队。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量差别大吗？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数超限怎么处理？",
+          "AI_FAQ_QUESTION_3": "如何在自己的设备上配置订阅？",
+          "AI_FAQ_QUESTION_4": "年付和月付怎么选更合适？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "sosdata.cn",
+    "host": "sosdata.cn"
+  },
+  "file_hashes": {
+    "index.html": "4c056989e18e0b66292d5153c3290225a50e92727c7e47bcec9a2ccb85901e13",
+    "sitemap.xml": "00d8ddb9cd407d2469d3b5f8de70d520dcab8cc871825da0a6b053433f735f4f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "47cfdbeb786afd9b8bf928a4383b70b55c1133583c8e4896f01f208974eaa59d",
+    "robots.txt": "b0e7da8bf67af8bcef2df67db8d449bbb0f40e537900578f74ab7bbcccaf2444",
+    "ba4d8b6f1654a758ae4bea23e080c203.txt": "2b48a34337075fc6e66b68165a2fa365c23b4d6e8749a040c1f009f16ed463cd"
+  },
+  "revision": "32ea156e4fd3690b771f876c7501a28b4b04efb2cd934e018514f8dc76e10c20"
+}
